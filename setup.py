@@ -17,9 +17,9 @@ if sys.platform == "win32":
     base = "Win32GUI"
 
 setup(
-    name="EbookDataGeter",
+    name="EbookDataGetter",
     version="1.2.0",
-    description="EbookDataGeter现代版",
+    description="EbookDataGetter 图书信息与书签检索工具",
     options={"build_exe": build_exe_options},
     executables=[Executable("main.py", base=base, icon="logo.ico")]
 )

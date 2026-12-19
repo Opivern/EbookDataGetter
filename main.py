@@ -186,10 +186,10 @@ class EbookDataGeterApp(ttk.Window):
             self.log_message(f"书签保存至: {path}")
 
     def open_github(self):
-        webbrowser.open("https://github.com/Hellohistory/EbookDataTools")
+        webbrowser.open("https://github.com/Opivern/EbookDataGetter")
 
     def open_gitee(self):
-        webbrowser.open("https://github.com/Hellohistory/EbookDataTools")
+        webbrowser.open("https://github.com/Opivern/Index")
 
 
 if __name__ == "__main__":

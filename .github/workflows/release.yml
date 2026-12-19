@@ -31,7 +31,7 @@ jobs:
       - name: Package the application into a zip file
         run: |
           $ARTIFACT_DIR = "build/exe.win-amd64-3.8"
-          $ZIP_NAME = "EbookDataGeter-${{ github.ref_name }}-windows.zip"
+          $ZIP_NAME = "EbookDataGetter-${{ github.ref_name }}-windows.zip"
           Compress-Archive -Path "$ARTIFACT_DIR/*" -DestinationPath $ZIP_NAME
           echo "ASSET_PATH=$ZIP_NAME" >> $env:GITHUB_ENV
         shell: powershell
@@ -40,7 +40,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: ${{ env.ASSET_PATH }}
-          name: "EbookDataGeter ${{ github.ref_name }}"
+          name: "EbookDataGetter ${{ github.ref_name }}"
           tag_name: ${{ github.ref_name }}
           body: |
             自动打包发布版本 ${{ github.ref_name }}。
