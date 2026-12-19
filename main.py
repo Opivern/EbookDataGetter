@@ -13,10 +13,10 @@ import webbrowser
 import bookmarkget
 
 
-class EbookDataGeterApp(ttk.Window):
+class EbookDataGetterApp(ttk.Window):
     def __init__(self):
         super().__init__(themename="cosmo")  # 主题可选: cosmo, superhero, darkly, flatly
-        self.title("EbookDataGeter Pro")
+        self.title("EbookDataGetter")
         self.geometry("1000x700")
         try:
             self.iconbitmap('logo.ico')
@@ -193,5 +193,5 @@ class EbookDataGeterApp(ttk.Window):
 
 
 if __name__ == "__main__":
-    app = EbookDataGeterApp()
+    app = EbookDataGetterApp()
     app.mainloop()
